@@ -7096,10 +7096,10 @@
       "meshRows": 4,
       "src": "parts/badge_heart.png",
       "bounds": {
-        "x": 546.33,
+        "x": 546,
         "y": 535.67,
-        "w": 19.33,
-        "h": 17
+        "w": 19.67,
+        "h": 17.33
       },
       "visible": true,
       "opacity": 1
