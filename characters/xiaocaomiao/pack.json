@@ -20,7 +20,8 @@
     "bangsShadow": {
       "alpha": 0.14,
       "offsetY": 7.5
-    }
+    },
+    "collarTop": 0.348
   },
   "license": "CC-BY-NC-ND-4.0",
   "i18n": {
