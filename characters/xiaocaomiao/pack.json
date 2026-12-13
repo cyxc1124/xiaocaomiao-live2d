@@ -34,6 +34,7 @@
       "highlightSubY": 3.4
     },
     "lashBend": true,
+    "mouthLine": true,
     "collarTop": 0.348
   },
   "license": "CC-BY-NC-ND-4.0",

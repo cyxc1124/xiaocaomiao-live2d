@@ -8355,10 +8355,10 @@
       "meshRows": 4,
       "src": "parts/mouth_tongue.png",
       "bounds": {
-        "x": 483.16,
-        "y": 405.44,
-        "w": 26.25,
-        "h": 15.47
+        "x": 482.22,
+        "y": 405.28,
+        "w": 28.13,
+        "h": 15.78
       },
       "visible": true,
       "opacity": 1,
@@ -8378,10 +8378,10 @@
       "meshRows": 2,
       "src": "parts/mouth_teeth.png",
       "bounds": {
-        "x": 484.25,
-        "y": 399.19,
-        "w": 23.13,
-        "h": 6.88
+        "x": 483.94,
+        "y": 398.56,
+        "w": 23.75,
+        "h": 7.66
       },
       "visible": true,
       "opacity": 1,
@@ -8423,10 +8423,10 @@
       "meshRows": 6,
       "src": "parts/mouth_pout.png",
       "bounds": {
-        "x": 484.88,
+        "x": 485.03,
         "y": 398.25,
-        "w": 22.34,
-        "h": 23.28
+        "w": 22.19,
+        "h": 21.25
       },
       "visible": true,
       "opacity": 1
