@@ -6,9 +6,10 @@
 
 - **最新主分支（实时更新）**：
   https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d
-- **最新稳定版本（`v2.2.1`，胸口领结与徽章精修版，走 jsDelivr 全球 CDN 不可变缓存）**：
-  https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.2.1
-- **历史稳定版本（`v2.2.0` / `v2.1.1` / `v2.1.0` / `v2.0.0`）**：
+- **最新稳定版本（`v2.2.2`，全身动态细节精修版，走 jsDelivr 全球 CDN 不可变缓存）**：
+  https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.2.2
+- **历史稳定版本（`v2.2.1` / `v2.2.0` / `v2.1.1` / `v2.1.0` / `v2.0.0`）**：
+  - `v2.2.1`：https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.2.1
   - `v2.2.0`：https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.2.0
   - `v2.1.1`：https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.1.1
   - `v2.1.0`：https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.1.0
@@ -25,7 +26,7 @@
 ## 103 拆件超清与头部九轴特性 / Highlights
 
 - **头部九轴立体变形（`head9Axis` v1，保脸型零变形重构）**：在 `rig.json` 内置完整 3×3 九宫格头部变形数据（`face` 极轻近刚体五官视差组 + `hair` 后发 9 层共享组 + 猫耳、前发、侧发、太阳穴透视发卡、发缝锚固呆毛等 18 个独立精调部件，`parallaxScale: 1`），`face_base` 与 `face_chin_shadow` 零额外多边形扭曲（`0.00 px`），上下俯仰与对角斜转头立体感自然的同时完整保留原画柔和萌系脸型，并支持工作台九轴开关实时切换
-- **4K 级超采样高清贴图（纯无损压缩，WebGL2 Mipmap + 4K PSD 导出）**：逻辑画布保持 `996×1328` 保证物理摆动与移动端构图 100% 校准，同时全身/头发/服装/猫耳/猫尾部件以 **`3×` 超清（等效 `2988×3984`）**输出，双眸与口腔 34 个五官微件以 **`6.4×` 原生 P4 精绘**输出，全部 103 张贴图经像素级无损压缩后总计仅 **~8.1 MB**，400% 放大依旧锐利无锯齿
+- **4K 级超采样高清贴图（纯无损压缩，WebGL2 Mipmap + 4K PSD 导出）**：逻辑画布保持 `996×1328` 保证物理摆动与移动端构图 100% 校准，同时全身/头发/服装/猫耳/猫尾部件以 **`3×` 超清（等效 `2988×3984`）**输出，双眸与口腔 34 个五官微件以 **`6.4×` 原生 P4 精绘**输出，全部 103 张贴图经像素级无损压缩后总计仅 **~7.95 MB**，400% 放大依旧锐利无锯齿
 - **103 拆件无缝多段精拆（≤128 远程上限）**：
   - **后发 9 层统一共享九轴域 + 哑光暗面内衬**：`hair_back_core` 脸后至后颈 100% 实心淡紫灰暗面（官方 `check_rear_hair.py` 0 缺口、亮度差仅 `1.0`），9 层后发统一绑定至共享联合包围盒的 `head9Axis.groups.hair`，层间九轴错位精确为 **0.000 px**、斜转零双线重影
   - **12 层紫晶果冻眼 × 2（24 件）+ 校准视距 & `lashBend` 折弯眨眼**：校准 `render.eyeGaze` 实现虹膜、独立猫瞳竖瞳孔、主次高光与四芒星光的自然角膜视差；启用 `render.lashBend: true` 并细化上下睫毛网格（`24×10` / `12×4`），半闭/微闭/自然闭眼零下眼袋留白与重影，同时保留微笑闭眼与 Wink 弯月弧线
@@ -43,7 +44,7 @@
 └── characters/
     └── xiaocaomiao/
         ├── pack.json                # 角色元数据、渲染精修参数与 5 语国际化配置
-        ├── rig.json                 # 103 拆件超清 + 头部九轴绑定清单 (schema: 2, v2.2.1)
+        ├── rig.json                 # 103 拆件超清 + 头部九轴绑定清单 (schema: 2, v2.2.2)
         ├── avatar.png               # 512×512 Retina 角色头像（无损优化）
         ├── LICENSE.md               # 角色资产协议
         └── parts/                   # 103 张超清原生透明 RGBA PNG 部件（纯无损压缩）
@@ -51,6 +52,11 @@
 
 ## 版本记录 / Changelog
 
+- **`v2.2.2`**：全身动态细节精修版
+  - **百褶裙零双线重影**：沿原画 4 条真实 A 字斜向褶缝重切 5 块 `skirt_pleat_*` 并与底裙统一 4×4 贝塞尔裙摆场及 14 行纵向网格（层间错位 `0.000 px`），彻底消除左右甩动与呼吸时的双褶线与裙角暗角台阶
+  - **水手领去双蓝条重影**：沿真实弯曲领缘重构 `collar_front_R/L` 与 `collar_stripe_R/L` 完整保留外弯蓝条，并将 `jacket_torso` 被水手领遮盖区域的残留蓝条无痕抹平为纯白衬衫底布
+  - **肩袖接缝零露缝**：将 `body_inner` 裸肩内收至 `jacket_torso` 后方并为 `sleeve_R/L` 补齐隐藏在衣身与领片后方的 `+16 px` 渐变白袖延展，双臂外展 `±1.0` 叠加侧转与最大呼吸零粉白裂隙
+  - **两侧鬓发完整连贯摆动**：将 `hair_side_R/L` 重构为太阳穴直通发梢的不断开完整主鬓发（`10×18` 密网格），按真实空气隙分离上翘碎发 `hair_side_R/L_wisp` 与下侧悬空发缕 `hair_side_R/L_tip`，彻底消除剧烈甩头中段分叉、竖直残丝与重复重影
 - **`v2.2.1`**：胸口领结与徽章精修版
   - **水手领结左右晃动修复**：按原画透明空隙与暗折线重构 `collar_bow_wing_R/L`、`collar_bow_knot` 与 `strap_R/L` 5 拆件，彻底消除左右摆动时双翼下方甩出的深蓝横刺毛刺；将领结扣对齐真实描边梯形轮廓，并将双侧飘带根部深延隐藏至领结扣内部且校准枢轴，极限晃动与最大呼吸下零露缝、零阶梯
   - **左胸爱心徽章去重影**：平滑色度抗锯齿重提 `badge_heart` 去除锯齿边缘，并对 `jacket_torso` 底布原绘爱心做二维明暗插值无痕抹平，彻底消除晃动与呼吸时的 1–2px 双层重影
