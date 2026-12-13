@@ -16,7 +16,6 @@
   - Studio 引擎代码、构建/切图/修图脚本（`*.mjs` / `*.py` / `*.sh`）
   - QA 对比截图、过程草稿、PSD 源文件、未裁剪原图
   - 工具缓存与系统垃圾文件（`.DS_Store`、`.codegraph/`、`node_modules/`、`tmp/` 等）
-  - 任何包含本机绝对路径（如 `/Users/...`、`C:\...`）或个人环境隐私信息的文档、脚本与配置
 - **禁止反向污染 Studio**：在本地 Studio 工作区调试或构建小草喵时，不得修改 `langcore-live2d-studio` 自身已跟踪的仓库源码（除非用户明确要求向 Studio 提交 PR）。
 
 ---
