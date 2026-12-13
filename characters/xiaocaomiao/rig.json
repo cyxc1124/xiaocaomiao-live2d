@@ -7111,17 +7111,17 @@
       "group": "accessory",
       "zIndex": 42,
       "pivot": [
-        494,
-        528
+        497,
+        532
       ],
       "meshCols": 6,
       "meshRows": 12,
       "src": "parts/strap_R.png",
       "bounds": {
         "x": 443,
-        "y": 524.67,
-        "w": 57,
-        "h": 109.67
+        "y": 524,
+        "w": 61.67,
+        "h": 110.33
       },
       "visible": true,
       "opacity": 1
@@ -7133,17 +7133,17 @@
       "group": "accessory",
       "zIndex": 43,
       "pivot": [
-        501,
-        528
+        503,
+        532
       ],
       "meshCols": 6,
       "meshRows": 12,
       "src": "parts/strap_L.png",
       "bounds": {
         "x": 496,
-        "y": 524.67,
+        "y": 524,
         "w": 55,
-        "h": 109.67
+        "h": 110.33
       },
       "visible": true,
       "opacity": 1
@@ -7155,8 +7155,8 @@
       "group": "accessory",
       "zIndex": 44,
       "pivot": [
-        497,
-        525
+        500,
+        531
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -7164,8 +7164,8 @@
       "bounds": {
         "x": 424.67,
         "y": 478.67,
-        "w": 75.67,
-        "h": 55.33
+        "w": 79.33,
+        "h": 56.67
       },
       "visible": true,
       "opacity": 1
@@ -7177,17 +7177,17 @@
       "group": "accessory",
       "zIndex": 45,
       "pivot": [
-        497,
-        525
+        500,
+        531
       ],
       "meshCols": 6,
       "meshRows": 6,
       "src": "parts/collar_bow_wing_L.png",
       "bounds": {
-        "x": 495,
+        "x": 496.33,
         "y": 482.67,
-        "w": 78,
-        "h": 51.67
+        "w": 76.67,
+        "h": 53.67
       },
       "visible": true,
       "opacity": 1
@@ -7199,17 +7199,17 @@
       "group": "accessory",
       "zIndex": 46,
       "pivot": [
-        497,
-        525
+        500,
+        531
       ],
       "meshCols": 4,
       "meshRows": 4,
       "src": "parts/collar_bow_knot.png",
       "bounds": {
-        "x": 485,
-        "y": 513,
-        "w": 25.33,
-        "h": 30.33
+        "x": 489,
+        "y": 518.67,
+        "w": 23.33,
+        "h": 25
       },
       "visible": true,
       "opacity": 1
