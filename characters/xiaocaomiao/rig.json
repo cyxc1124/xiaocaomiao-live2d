@@ -6841,111 +6841,111 @@
       "opacity": 1
     },
     {
-      "id": "skirt_panel_R_outer",
+      "id": "skirt_pleat_R_outer",
       "name": "Skirt Outer Right Pleat",
       "nameZh": "水手裙 · 右外侧百褶片",
       "group": "body",
       "zIndex": 30,
       "pivot": [
-        388,
+        411,
         672
       ],
-      "meshCols": 6,
-      "meshRows": 10,
-      "src": "parts/skirt_panel_R_outer.png",
+      "meshCols": 8,
+      "meshRows": 14,
+      "src": "parts/skirt_pleat_R_outer.png",
       "bounds": {
         "x": 352.67,
-        "y": 671,
-        "w": 74,
-        "h": 155.33
+        "y": 664.67,
+        "w": 106.33,
+        "h": 162.33
       },
       "visible": true,
       "opacity": 1
     },
     {
-      "id": "skirt_panel_L_outer",
+      "id": "skirt_pleat_L_outer",
       "name": "Skirt Outer Left Pleat",
       "nameZh": "水手裙 · 左外侧百褶片",
       "group": "body",
       "zIndex": 31,
       "pivot": [
-        600,
+        578,
         672
       ],
-      "meshCols": 6,
-      "meshRows": 10,
-      "src": "parts/skirt_panel_L_outer.png",
+      "meshCols": 8,
+      "meshRows": 14,
+      "src": "parts/skirt_pleat_L_outer.png",
       "bounds": {
-        "x": 562.67,
-        "y": 671,
-        "w": 71.33,
-        "h": 156.33
+        "x": 552.33,
+        "y": 664.67,
+        "w": 81.67,
+        "h": 157.33
       },
       "visible": true,
       "opacity": 1
     },
     {
-      "id": "skirt_panel_R_mid",
+      "id": "skirt_pleat_R_mid",
       "name": "Skirt Mid Right Pleat",
       "nameZh": "水手裙 · 右中前褶层",
       "group": "body",
       "zIndex": 32,
       "pivot": [
-        442,
+        462,
         672
       ],
-      "meshCols": 6,
-      "meshRows": 10,
-      "src": "parts/skirt_panel_R_mid.png",
+      "meshCols": 8,
+      "meshRows": 14,
+      "src": "parts/skirt_pleat_R_mid.png",
       "bounds": {
-        "x": 408.67,
-        "y": 671,
-        "w": 67,
-        "h": 161.67
+        "x": 422,
+        "y": 664.67,
+        "w": 68.33,
+        "h": 168.67
       },
       "visible": true,
       "opacity": 1
     },
     {
-      "id": "skirt_panel_L_mid",
+      "id": "skirt_pleat_L_mid",
       "name": "Skirt Mid Left Pleat",
       "nameZh": "水手裙 · 左中前褶层",
       "group": "body",
       "zIndex": 33,
       "pivot": [
-        546,
+        550,
         672
       ],
-      "meshCols": 6,
-      "meshRows": 10,
-      "src": "parts/skirt_panel_L_mid.png",
+      "meshCols": 8,
+      "meshRows": 14,
+      "src": "parts/skirt_pleat_L_mid.png",
       "bounds": {
-        "x": 512.67,
-        "y": 671,
-        "w": 67,
-        "h": 160.67
+        "x": 524,
+        "y": 664.67,
+        "w": 66.67,
+        "h": 166
       },
       "visible": true,
       "opacity": 1
     },
     {
-      "id": "skirt_panel_center",
+      "id": "skirt_pleat_center",
       "name": "Skirt Center Front Pleat",
       "nameZh": "水手裙 · 中央前褶高光层",
       "group": "body",
       "zIndex": 34,
       "pivot": [
-        494,
+        507,
         672
       ],
-      "meshCols": 6,
-      "meshRows": 10,
-      "src": "parts/skirt_panel_center.png",
+      "meshCols": 8,
+      "meshRows": 14,
+      "src": "parts/skirt_pleat_center.png",
       "bounds": {
-        "x": 458.67,
-        "y": 671,
-        "w": 71,
-        "h": 162.33
+        "x": 473.67,
+        "y": 664.67,
+        "w": 69.67,
+        "h": 168.33
       },
       "visible": true,
       "opacity": 1
@@ -6964,10 +6964,10 @@
       "meshRows": 4,
       "src": "parts/skirt_waistband.png",
       "bounds": {
-        "x": 407.33,
+        "x": 410.33,
         "y": 642,
-        "w": 176.67,
-        "h": 41.33
+        "w": 170.67,
+        "h": 35.67
       },
       "visible": true,
       "opacity": 1
