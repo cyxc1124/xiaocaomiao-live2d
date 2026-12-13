@@ -9154,8 +9154,8 @@
         459.41,
         375.13
       ],
-      "meshCols": 6,
-      "meshRows": 2,
+      "meshCols": 12,
+      "meshRows": 4,
       "src": "parts/eye_R_lashes_lower.png",
       "bounds": {
         "x": 440.34,
@@ -9176,8 +9176,8 @@
         459.41,
         375.13
       ],
-      "meshCols": 8,
-      "meshRows": 4,
+      "meshCols": 24,
+      "meshRows": 10,
       "src": "parts/eye_R_lashes_upper.png",
       "bounds": {
         "x": 427.53,
@@ -9424,8 +9424,8 @@
         527.38,
         370.91
       ],
-      "meshCols": 6,
-      "meshRows": 2,
+      "meshCols": 12,
+      "meshRows": 4,
       "src": "parts/eye_L_lashes_lower.png",
       "bounds": {
         "x": 515.19,
@@ -9446,8 +9446,8 @@
         527.38,
         370.91
       ],
-      "meshCols": 8,
-      "meshRows": 4,
+      "meshCols": 24,
+      "meshRows": 10,
       "src": "parts/eye_L_lashes_upper.png",
       "bounds": {
         "x": 510.03,

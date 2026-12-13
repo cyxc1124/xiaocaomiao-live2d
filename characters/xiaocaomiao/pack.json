@@ -21,6 +21,19 @@
       "alpha": 0.14,
       "offsetY": 7.5
     },
+    "eyeGaze": {
+      "irisX": 6,
+      "irisUpY": 3.8,
+      "irisDownY": 3.8,
+      "pupilX": 7.2,
+      "pupilUpY": 4.6,
+      "pupilDownY": 4.8,
+      "highlightMainX": 6.6,
+      "highlightMainY": 3.8,
+      "highlightSubX": 5.6,
+      "highlightSubY": 3.4
+    },
+    "lashBend": true,
     "collarTop": 0.348
   },
   "license": "CC-BY-NC-ND-4.0",
