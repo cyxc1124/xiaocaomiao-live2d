@@ -6,9 +6,10 @@
 
 - **最新主分支（实时更新）**：
   https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d
-- **最新稳定版本（`v2.2.0`，全面精修版，走 jsDelivr 全球 CDN 不可变缓存）**：
-  https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.2.0
-- **历史稳定版本（`v2.1.1` / `v2.1.0` / `v2.0.0`）**：
+- **最新稳定版本（`v2.2.1`，胸口领结与徽章精修版，走 jsDelivr 全球 CDN 不可变缓存）**：
+  https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.2.1
+- **历史稳定版本（`v2.2.0` / `v2.1.1` / `v2.1.0` / `v2.0.0`）**：
+  - `v2.2.0`：https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.2.0
   - `v2.1.1`：https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.1.1
   - `v2.1.0`：https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.1.0
   - `v2.0.0`：https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=cyxc1124/xiaocaomiao-live2d@v2.0.0
@@ -42,7 +43,7 @@
 └── characters/
     └── xiaocaomiao/
         ├── pack.json                # 角色元数据、渲染精修参数与 5 语国际化配置
-        ├── rig.json                 # 103 拆件超清 + 头部九轴绑定清单 (schema: 2, v2.2.0)
+        ├── rig.json                 # 103 拆件超清 + 头部九轴绑定清单 (schema: 2, v2.2.1)
         ├── avatar.png               # 512×512 Retina 角色头像（无损优化）
         ├── LICENSE.md               # 角色资产协议
         └── parts/                   # 103 张超清原生透明 RGBA PNG 部件（纯无损压缩）
@@ -50,6 +51,9 @@
 
 ## 版本记录 / Changelog
 
+- **`v2.2.1`**：胸口领结与徽章精修版
+  - **水手领结左右晃动修复**：按原画透明空隙与暗折线重构 `collar_bow_wing_R/L`、`collar_bow_knot` 与 `strap_R/L` 5 拆件，彻底消除左右摆动时双翼下方甩出的深蓝横刺毛刺；将领结扣对齐真实描边梯形轮廓，并将双侧飘带根部深延隐藏至领结扣内部且校准枢轴，极限晃动与最大呼吸下零露缝、零阶梯
+  - **左胸爱心徽章去重影**：平滑色度抗锯齿重提 `badge_heart` 去除锯齿边缘，并对 `jacket_torso` 底布原绘爱心做二维明暗插值无痕抹平，彻底消除晃动与呼吸时的 1–2px 双层重影
 - **`v2.2.0`**：全面视觉与绑定精修版
   - **九轴保脸型零变形重构**：移除 `head9Axis.groups.head` 脸部多边形扭曲（`face_base` / `face_chin_shadow` 额外形变 `0.00 px`），将 `head9Axis.groups.face` 收敛为极轻近刚体视差（`±2.0 ~ ±2.27 px`、网内差 `≤ 0.27 px`），彻底消除抬头扁下巴、侧转花生脸颊与低头尖锥变形，同时保留 18 个头部外围部件与 9 层后发的 3D 九轴纵深
   - **呆毛锚固**：调整 `ahoge` 枢轴并解析抵消与发冠刘海的程序化深度差，9 轴全姿态发缝零漂移
